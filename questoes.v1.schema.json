@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/olucascruz/las_questoes/docs/conteudo/schema/questoes.v1.schema.json",
+  "title": "Arquivo de questões do Las Questões",
+  "type": "object",
+  "required": ["questoes"],
+  "properties": {
+    "titulo": { "type": "string" },
+    "descricao": { "type": "string" },
+    "autor": { "type": "string" },
+    "licenca": { "type": "string" },
+    "questoes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/questao" }
+    }
+  },
+  "$defs": {
+    "texto": { "type": "string", "pattern": "\\S" },
+    "questao": {
+      "type": "object",
+      "required": ["enunciado", "correta"],
+      "properties": {
+        "enunciado": { "$ref": "#/$defs/texto", "maxLength": 10000 },
+        "alternativas": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/texto", "maxLength": 2000 }
+        },
+        "correta": { "type": ["string", "boolean"] },
+        "descricao": { "type": "string", "maxLength": 10000 },
+        "assunto": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "origem": { "type": "string" }
+      },
+      "if": { "required": ["alternativas"] },
+      "then": { "properties": { "correta": { "type": "string" } } },
+      "else": { "properties": { "correta": { "type": "boolean" } } }
+    }
+  }
+}

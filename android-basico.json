@@ -1,0 +1,96 @@
+{
+  "$schema": "./questoes.v1.schema.json",
+  "titulo": "Android básico",
+  "descricao": "Ciclo de vida, Compose e arquitetura",
+  "autor": "olucascruz",
+  "licenca": "CC-BY-4.0",
+  "questoes": [
+    {
+      "enunciado": "Qual método do ciclo de vida da Activity é chamado quando ela é criada?",
+      "alternativas": ["onCreate()", "onStart()", "onResume()", "onPause()"],
+      "correta": "onCreate()",
+      "descricao": "A ordem ao abrir é onCreate() → onStart() → onResume(). onCreate() é onde se configura a tela.",
+      "assunto": "Ciclo de vida",
+      "tags": ["Activity"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Um ViewModel sobrevive à rotação da tela.",
+      "correta": true,
+      "descricao": "O ViewModel fica retido durante mudanças de configuração, como rotação, e só é limpo quando a tela é finalizada de vez.",
+      "assunto": "Arquitetura",
+      "tags": ["ViewModel"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Em Jetpack Compose, qual função guarda um valor entre recomposições?",
+      "alternativas": ["remember", "LaunchedEffect", "derivedStateOf", "SideEffect"],
+      "correta": "remember",
+      "descricao": "remember guarda o valor enquanto o composable estiver na composição. Para sobreviver à rotação, use rememberSaveable.",
+      "assunto": "Compose",
+      "tags": ["estado"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Em Compose, qual layout empilha os filhos na vertical?",
+      "alternativas": ["Row", "Column", "Box", "Spacer"],
+      "correta": "Column",
+      "descricao": "Column organiza na vertical, Row na horizontal e Box sobrepõe os filhos.",
+      "assunto": "Compose",
+      "tags": ["layout"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Em Compose, a ordem dos modificadores não altera o resultado: padding().background() e background().padding() desenham igual.",
+      "correta": false,
+      "descricao": "Os modificadores são aplicados em sequência. Com padding antes do background, o fundo não cobre o espaçamento; com background antes, cobre.",
+      "assunto": "Compose",
+      "tags": ["Modifier"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual biblioteca do Jetpack fornece um banco SQLite com consultas verificadas em tempo de compilação?",
+      "alternativas": ["Room", "DataStore", "WorkManager", "Paging"],
+      "correta": "Room",
+      "descricao": "Room valida as queries SQL dos DAOs na compilação. DataStore guarda pares chave-valor ou objetos tipados, sem SQL.",
+      "assunto": "Persistência",
+      "tags": ["Room"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual API é a mais indicada para tarefas em segundo plano que precisam ser executadas mesmo se o app for fechado?",
+      "alternativas": ["WorkManager", "Thread", "Handler", "AsyncTask"],
+      "correta": "WorkManager",
+      "descricao": "WorkManager agenda trabalho garantido, que continua após o app fechar ou o aparelho reiniciar, respeitando restrições como rede e bateria.",
+      "assunto": "Segundo plano",
+      "tags": ["WorkManager"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Fazer uma requisição de rede na thread principal lança NetworkOnMainThreadException.",
+      "correta": true,
+      "descricao": "O Android bloqueia rede na main thread para não travar a interface. Use coroutines com Dispatchers.IO, por exemplo.",
+      "assunto": "Threads",
+      "tags": ["coroutines"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Em qual arquivo são declaradas as permissões que o app usa, como INTERNET?",
+      "alternativas": ["AndroidManifest.xml", "build.gradle.kts", "strings.xml", "proguard-rules.pro"],
+      "correta": "AndroidManifest.xml",
+      "descricao": "Permissões são declaradas com <uses-permission> no AndroidManifest.xml.",
+      "assunto": "Configuração",
+      "tags": ["permissões"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual tipo do Kotlin é usado no ViewModel para expor um estado observável que sempre tem um valor atual?",
+      "alternativas": ["StateFlow", "Channel", "Sequence", "Deferred"],
+      "correta": "StateFlow",
+      "descricao": "StateFlow sempre tem um valor (value) e emite as mudanças; na UI, colete com collectAsStateWithLifecycle().",
+      "assunto": "Arquitetura",
+      "tags": ["Flow", "estado"],
+      "origem": "Autoral"
+    }
+  ]
+}

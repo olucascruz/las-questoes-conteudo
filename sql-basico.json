@@ -1,0 +1,94 @@
+{
+  "$schema": "./questoes.v1.schema.json",
+  "titulo": "SQL básico",
+  "descricao": "Consultas, filtros, junções e chaves",
+  "autor": "olucascruz",
+  "licenca": "CC-BY-4.0",
+  "questoes": [
+    {
+      "enunciado": "Qual comando SQL é utilizado para consultar dados?",
+      "alternativas": ["INSERT", "SELECT", "UPDATE", "DELETE"],
+      "correta": "SELECT",
+      "descricao": "SELECT lê dados de uma ou mais tabelas; os outros comandos alteram os dados.",
+      "assunto": "Consultas",
+      "tags": ["DML"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Uma chave primária pode conter valores nulos.",
+      "correta": false,
+      "descricao": "A chave primária identifica cada linha, por isso é sempre NOT NULL e única.",
+      "assunto": "Chaves",
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual cláusula filtra os grupos formados por GROUP BY?",
+      "alternativas": ["WHERE", "HAVING", "ORDER BY", "LIMIT"],
+      "correta": "HAVING",
+      "descricao": "WHERE filtra linhas antes do agrupamento; HAVING filtra os grupos depois, e pode usar funções de agregação como COUNT(*).",
+      "assunto": "Agrupamento",
+      "tags": ["GROUP BY", "agregação"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual junção retorna todas as linhas da tabela da esquerda, mesmo sem correspondência na tabela da direita?",
+      "alternativas": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "CROSS JOIN"],
+      "correta": "LEFT JOIN",
+      "descricao": "No LEFT JOIN, as linhas da esquerda sem par aparecem com NULL nas colunas da direita.",
+      "assunto": "Junções",
+      "tags": ["JOIN"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "A expressão coluna = NULL é a forma correta de encontrar linhas em que a coluna não tem valor.",
+      "correta": false,
+      "descricao": "Comparar com NULL usando = resulta em UNKNOWN, nunca em verdadeiro. Use coluna IS NULL.",
+      "assunto": "Consultas",
+      "tags": ["NULL"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual função de agregação conta as linhas de um resultado?",
+      "alternativas": ["SUM", "COUNT", "AVG", "MAX"],
+      "correta": "COUNT",
+      "descricao": "COUNT(*) conta todas as linhas; COUNT(coluna) conta só as linhas em que a coluna não é NULL.",
+      "assunto": "Agrupamento",
+      "tags": ["agregação"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual restrição garante que o valor de uma coluna exista na chave primária de outra tabela?",
+      "alternativas": ["UNIQUE", "CHECK", "FOREIGN KEY", "DEFAULT"],
+      "correta": "FOREIGN KEY",
+      "descricao": "A chave estrangeira (FOREIGN KEY) mantém a integridade referencial entre as tabelas.",
+      "assunto": "Chaves",
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "O comando DELETE sem cláusula WHERE remove todas as linhas da tabela.",
+      "correta": true,
+      "descricao": "Sem WHERE, o DELETE se aplica a todas as linhas. A estrutura da tabela continua existindo; para apagá-la, use DROP TABLE.",
+      "assunto": "Alteração de dados",
+      "tags": ["DML"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual comando altera valores de linhas que já existem?",
+      "alternativas": ["ALTER TABLE", "UPDATE", "INSERT", "MERGE TABLE"],
+      "correta": "UPDATE",
+      "descricao": "UPDATE muda os dados das linhas; ALTER TABLE muda a estrutura da tabela (colunas, restrições).",
+      "assunto": "Alteração de dados",
+      "tags": ["DML"],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual é a ordem padrão do ORDER BY quando ASC ou DESC não é informado?",
+      "alternativas": ["Crescente", "Decrescente", "Ordem de inserção", "Aleatória"],
+      "correta": "Crescente",
+      "descricao": "ORDER BY usa ASC (crescente) por padrão.",
+      "assunto": "Consultas",
+      "tags": ["ORDER BY"],
+      "origem": "Autoral"
+    }
+  ]
+}

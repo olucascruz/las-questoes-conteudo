@@ -1,0 +1,87 @@
+{
+  "titulo": "Kotlin básico",
+  "descricao": "Null safety, coleções e funções",
+  "autor": "olucascruz",
+  "licenca": "CC-BY-4.0",
+  "questoes": [
+    {
+      "enunciado": "Qual operador retorna um valor padrão quando a expressão à esquerda é nula?",
+      "alternativas": [
+        "?:",
+        "?.",
+        "!!",
+        "as?"
+      ],
+      "correta": "?:",
+      "descricao": "O operador Elvis (?:) avalia e retorna o lado direito quando o lado esquerdo é null. Ex.: val nome = usuario?.nome ?: \"Anônimo\".",
+      "assunto": "Null safety",
+      "tags": [
+        "operadores"
+      ],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "O que acontece ao usar o operador !! em uma variável cujo valor é null?",
+      "alternativas": [
+        "É lançada uma NullPointerException em tempo de execução.",
+        "A expressão retorna null silenciosamente.",
+        "O código não compila.",
+        "O valor é convertido para uma string vazia."
+      ],
+      "correta": "É lançada uma NullPointerException em tempo de execução.",
+      "descricao": "O operador !! (not-null assertion) converte o tipo para não nulo e lança NullPointerException se o valor for null.",
+      "assunto": "Null safety",
+      "tags": [
+        "operadores",
+        "exceções"
+      ],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Uma variável declarada com val do tipo MutableList<String> não permite adicionar itens à lista.",
+      "correta": false,
+      "descricao": "val impede reatribuir a referência, mas não torna o objeto imutável: a MutableList continua aceitando add().",
+      "assunto": "Variáveis",
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Qual o resultado de listOf(1, 2, 3, 4).filter { it % 2 == 0 }.map { it * 10 }?",
+      "alternativas": [
+        "[20, 40]",
+        "[10, 30]",
+        "[10, 20, 30, 40]",
+        "[2, 4]"
+      ],
+      "correta": "[20, 40]",
+      "descricao": "filter mantém os pares (2 e 4) e map multiplica cada um por 10, resultando em [20, 40].",
+      "assunto": "Coleções",
+      "tags": [
+        "listas"
+      ],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Quais funções o compilador gera automaticamente para uma data class, a partir das propriedades do construtor primário?",
+      "alternativas": [
+        "equals(), hashCode(), toString(), copy() e componentN().",
+        "Apenas toString().",
+        "Getters e setters para todas as propriedades, e nada mais.",
+        "compareTo() e clone()."
+      ],
+      "correta": "equals(), hashCode(), toString(), copy() e componentN().",
+      "descricao": "Uma data class ganha equals()/hashCode(), toString(), copy() e funções componentN() para desestruturação, baseadas nas propriedades do construtor primário.",
+      "assunto": "Classes",
+      "tags": [
+        "data class"
+      ],
+      "origem": "Autoral"
+    },
+    {
+      "enunciado": "Em Kotlin, classes são finais por padrão e precisam do modificador open para serem herdadas.",
+      "correta": true,
+      "descricao": "Diferente de Java, toda classe Kotlin é final por padrão; use open class para permitir herança.",
+      "assunto": "Classes",
+      "origem": "Autoral"
+    }
+  ]
+}
