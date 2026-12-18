@@ -1,0 +1,722 @@
+{
+  "$schema": "https://raw.githubusercontent.com/olucascruz/las-questoes-conteudo/main/questoes.v1.schema.json",
+  "titulo": "IMPLURB 2012 - Analista de TI (Análise de Sistemas)",
+  "descricao": "Concurso 005/2012, Prefeitura de Manaus (Cetro). Respostas do gabarito provisório. «» marca as palavras sublinhadas na prova.",
+  "questoes": [
+    {
+      "enunciado": "Remédios na dose certa\n\nÉ cada vez maior a percepção, por parte das organizações, de que oferecer o plano de saúde não é o suficiente para garantir profissionais saudáveis e ativos no trabalho. “Um funcionário, por exemplo, falta para ir ao médico. Para realizar os exames solicitados, ele falta de novo. E para levar os resultados ao consultório, se ausenta mais uma vez. Se ele não tomar os remédios receitados, porque não tem dinheiro para comprá-los, poderá ser internado por conta da doença. Ou seja, não adiantou nada a empresa conceder a esse colaborador o plano de saúde”, diz o diretor executivo da Vidalink, Luís González.\n\nA opinião do executivo justifica o interesse do mundo corporativo no benefício farmácia ou nos programas de PBM (do inglês PharmacyBenefit Management). Uma pesquisa feita pela Vidalink em 2010, com 120 empresas que, juntas, têm um faturamento equivalente a 8% do PIB brasileiro, concluiu que 68% delas ofereciam desconto em folha para a compra de medicamentos, enquanto 29% ofereciam subsídio – 19% das que ofereciam essa modalidade subsidiavam mais de 70% do custo dos remédios, enquanto o nível médio de subsídio era de 53% sobre o valor do medicamento.\n\nNa prática, nem sempre a empresa tem recursos financeiros para um programa de benefício que subsidie a aquisição dos remédios ou que englobe todos os seus colaboradores. Ela, contudo, pode buscar alternativas compatíveis com o seu orçamento. “Uma solução criativa é fazer um convênio com farmácias para conseguir descontos nos custos dos medicamentos”, afirma a gerente de placement e pesquisas de benefícios da Aon Hewitt, Renata Freire, lembrando que essa prática foi a opção de 48% das empresas que participaram de uma pesquisa recente feita pela consultoria. “Porém, vale ressaltar que essa ação não garante que o medicamento esteja sendo comprado por pacientes crônicos, o que afeta diretamente a gestão de saúde integrada.”\n\nOutro caminho adotado por algumas companhias é fazer uma seleção dos profissionais que receberão o subsídio ou criar determinadas regras para a concessão do benefício. “Se a organização não tem condições financeiras de prover o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda, decidir dar subsídios apenas à compra de medicamentos genéricos, ou àqueles que possuem determinadas patologias ou doenças crônicas que mais prejudicam a produtividade no trabalho”, diz González. De acordo com ele, em geral, diabetes, hipertensão, colesterol e doenças pulmonares estão na lista dos principais males que afetam os profissionais e causam prejuízo às companhias. Outra doença cuja incidência vem aumentando ao longo dos últimos anos é a depressão.\n\nJacqueline Sobral – Revista Melhor Online (março/2012).\n\nA respeito das informações presentes no texto, analise as assertivas abaixo.\nI. Oferecer o plano de saúde não é o suficiente para garantir profissionais saudáveis porque não há condições reais para que todos sejam contemplados.\nII. A pesquisa feita pela Vidalink em 2010 evidencia o fato de que as empresas não têm condições para atender aos funcionários.\nIII. O texto apresenta algumas alternativas para auxiliar os funcionários, como priorizar os mais necessitados, auxiliar na compra de medicamentos genéricos e outros tipos de ajuda.\nIV. As doenças crônicas não podem ser incluídas na lista de prioridades em relação a medicamentos porque são de uso prolongado.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e II, apenas.",
+        "II, apenas.",
+        "I, III e IV, apenas.",
+        "III, apenas.",
+        "II e IV, apenas."
+      ],
+      "correta": "III, apenas.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 1"
+    },
+    {
+      "enunciado": "No trecho: “Se a organização não tem condições financeiras de «prover» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”, a palavra destacada pode ser substituída, sem que haja prejuízo semântico, por",
+      "alternativas": [
+        "“Se a organização não tem condições financeiras de «sanar» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”.",
+        "“Se a organização não tem condições financeiras de «fornecer» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”.",
+        "“Se a organização não tem condições financeiras de «buscar» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”.",
+        "“Se a organização não tem condições financeiras de «transferir» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”.",
+        "“Se a organização não tem condições financeiras de «recomendar» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”."
+      ],
+      "correta": "“Se a organização não tem condições financeiras de «fornecer» o benefício farmácia a todos os seus colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda”.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 2"
+    },
+    {
+      "enunciado": "As alternativas abaixo apresentam trechos modificados do texto. Assinale a que apresenta erro ortográfico.",
+      "alternativas": [
+        "É cada vez maior e mais nítida a percepção, por parte das organizações, de que oferecer o plano de saúde ideal não é o suficiente para garantir profissionais saudáveis e ativos no trabalho.",
+        "Se ele não tomar os remédios anteriormente receitados, porque não tem dinheiro suficiente para comprá-los, poderá ser constantemente internado por conta da doença.",
+        "Na prática, nem sempre a referida empresa tem recursos financeiros ascessíveis para um programa de benefício que subsidie a aquisição dos remédios ou que englobe todos os seus colaboradores.",
+        "Outro caminho muito adotado por algumas companhias é fazer uma seleção prévia dos profissionais que receberão o almejado subsídio ou criar determinadas regras para a concessão do benefício.",
+        "Se a atual organização não tem condições financeiras de prover adequadamente o benefício farmácia a todos os seus atuais colaboradores, ela pode, por exemplo, subsidiar os funcionários com menor renda."
+      ],
+      "correta": "Na prática, nem sempre a referida empresa tem recursos financeiros ascessíveis para um programa de benefício que subsidie a aquisição dos remédios ou que englobe todos os seus colaboradores.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 3"
+    },
+    {
+      "enunciado": "Observe o trecho: “É cada vez maior a percepção, por parte das organizações, de que oferecer o plano de «saúde» não é o suficiente para garantir profissionais saudáveis e ativos no trabalho.”\nAssinale a alternativa cuja palavra destacada apresenta a mesma regra de acentuação da palavra “saúde”.",
+      "alternativas": [
+        "Um «funcionário», por exemplo, falta para ir ao médico. Para realizar os exames solicitados, ele falta de novo.",
+        "A opinião do executivo justifica o interesse do mundo corporativo no benefício «farmácia» ou nos programas de PBM.",
+        "«Porém», vale ressaltar que essa ação não garante que o medicamento esteja sendo comprado por pacientes crônicos, o que afeta diretamente a gestão de saúde integrada.",
+        "Na «prática», nem sempre a empresa tem recursos financeiros para um programa de beneficio que subsidie a aquisição dos remédios ou que englobe todos os seus colaboradores.",
+        "De acordo com ele, em geral, diabetes, hipertensão, colesterol e doenças pulmonares estão na lista dos principais males que afetam os profissionais e causam «prejuízo» às companhias."
+      ],
+      "correta": "De acordo com ele, em geral, diabetes, hipertensão, colesterol e doenças pulmonares estão na lista dos principais males que afetam os profissionais e causam «prejuízo» às companhias.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 4"
+    },
+    {
+      "enunciado": "As afirmativas abaixo apresentam uma preposição destacada, exceto uma. Assinale-a.",
+      "alternativas": [
+        "“É cada vez maior a percepção, por parte das organizações, «de» que oferecer o plano de saúde não é o suficiente para garantir profissionais saudáveis”.",
+        "“Se ele não tomar os remédios receitados, porque não tem dinheiro «para» comprá-los, poderá ser internado por conta da doença”.",
+        "“«Uma» pesquisa feita pela Vidalink em 2010, com 120 empresas que, juntas, têm um faturamento equivalente a 8% do PIB brasileiro”.",
+        "“Outro caminho adotado «por» algumas companhias é fazer uma seleção dos profissionais que receberão o subsídio ou criar determinadas regras para a concessão do benefício”.",
+        "“De acordo «com» ele, em geral, diabetes, hipertensão, colesterol e doenças pulmonares estão na lista dos principais males que afetam os profissionais e causam prejuízo às companhias”."
+      ],
+      "correta": "“«Uma» pesquisa feita pela Vidalink em 2010, com 120 empresas que, juntas, têm um faturamento equivalente a 8% do PIB brasileiro”.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 5"
+    },
+    {
+      "enunciado": "“Sabe-se atualmente que as doenças crônicas representam mais de 75% dos custos de «sinistralidade» dos planos de saúde”.\nA palavra destacada origina-se da palavra sinistro que, no contexto no qual está inserida, possui aproximação de sentido com as palavras",
+      "alternativas": [
+        "acidente e dano.",
+        "ocorrência e familiaridade.",
+        "queda e inconsequência.",
+        "busca e deliberação.",
+        "apreensão e transporte."
+      ],
+      "correta": "acidente e dano.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 6"
+    },
+    {
+      "enunciado": "Assinale a alternativa na qual o emprego da palavra “que” tenha a função de conjunção integrante.",
+      "alternativas": [
+        "O diretor de negócios Marcos Brêda, acrescenta «que» o mapeamento e o tratamento das doenças crônicas são fundamentais não apenas para aumentar a produtividade no trabalho.",
+        "A identificação e a criação de programas «que» permitam a adesão ao tratamento de suas doenças crônicas são ações-foco do PBM.",
+        "(...) Allan Assumpção, geralmente uma carteira de beneficiários possui, em média, 10% de doentes crônicos «que» correspondem a mais de 70% dos custos com saúde.",
+        "Para Assumpção, o número de organizações «que» têm seus benefícios de medicamentos administrados por gestoras especializadas vem crescendo devido a fatores como redução dos custos de administração dos benefícios, (...)",
+        "Observamos um crescimento mais elevado e consistente da demanda, especialmente nos últimos três anos, pois as empresas «que» estão cada vez mais interessadas em cuidar da saúde de seus colaboradores apresenta uma gestão em todas as frentes."
+      ],
+      "correta": "O diretor de negócios Marcos Brêda, acrescenta «que» o mapeamento e o tratamento das doenças crônicas são fundamentais não apenas para aumentar a produtividade no trabalho.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 7"
+    },
+    {
+      "enunciado": "Em relação ao emprego e à classificação das palavras destacadas, correlacione as colunas e assinale a alternativa que apresenta a sequência correta.\nColuna I\n1. Verbo na forma nominal do gerúndio.\n2. Verbo na forma nominal do infinitivo.\n3. Verbo na forma nominal do particípio.\nColuna II\n( ) «Assegurar» mais eficiência com colaboradores mais assistidos e reduzir custos.\n( ) O número de organizações que têm seus benefícios de medicamentos administrados por gestoras especializadas vem «crescendo».\n( ) Esses usuários tinham «comprado» mensalmente medicamentos, enquanto os demais 90% compram esporadicamente.\n( ) O tratamento das doenças crônicas são fundamentais não apenas para «aumentar» a produtividade no trabalho, mas também para diminuir o custo.",
+      "alternativas": [
+        "2/ 1/ 3/ 2",
+        "1/ 3/ 3/ 2",
+        "2/ 1/ 2/ 3",
+        "3/ 2/ 1/ 3",
+        "2/ 3/ 2/ 1"
+      ],
+      "correta": "2/ 1/ 3/ 2",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 8"
+    },
+    {
+      "enunciado": "As alternativas abaixo apresentam um advérbio destacado, exceto uma. Assinale-a.",
+      "alternativas": [
+        "Esses usuários compram «mensalmente» medicamentos, enquanto os demais 90% compram esporadicamente.",
+        "O diretor de negócios Marcos Brêda, acrescenta que o mapeamento e o tratamento das doenças crônicas são fundamentais «não» apenas para aumentar a produtividade no trabalho.",
+        "Os relatórios clínicos ajudam «muito» o RH e os departamentos médicos das empresas.",
+        "O benefício farmácia, de fato, diferencia as empresas no mercado competitivo de «hoje».",
+        "As empresas estão «cada» vez mais interessadas em cuidar da saúde de seus colaboradores por meio de uma gestão em todas as frentes."
+      ],
+      "correta": "As empresas estão «cada» vez mais interessadas em cuidar da saúde de seus colaboradores por meio de uma gestão em todas as frentes.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 9"
+    },
+    {
+      "enunciado": "Assinale a alternativa que preenche correta e respectivamente as lacunas.\n“O diretor da empresa assegura que haverá mais ______ e segurança no tratamento dado aos funcionários e também ao processo de ______. É necessário ______, ainda, que há muitos pontos a serem discutidos, como a tão falada questão da ______.”",
+      "alternativas": [
+        "acessibilidade/ rescisão/ frisar/ assiduidade",
+        "acessibilidade/ recisão/ frisar/ asciduidade",
+        "ascessibilidade/ rescisão/ frizar/ assiduidade",
+        "assecibilidade/ rescisão/ frisar/ aciduidade",
+        "acessibilidade/ ressisão/ frizar/ assiduidade"
+      ],
+      "correta": "acessibilidade/ rescisão/ frisar/ assiduidade",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 10"
+    },
+    {
+      "enunciado": "Leia as assertivas abaixo a respeito das classes de palavras.\nI. Na frase: “«Com» uma gestão eficiente, a empresa pode entrar em contato com um funcionário que possui uma doença crônica”, o vocábulo destacado é uma preposição.\nII. Na frase: “«Isso» acontece muito com pessoas que têm asma”, o termo destacado é classificado como pronome indefinido.\nIII. Na frase: “Um programa que ofereça alguma subvenção pode «melhorar» a aderência aos medicamentos, «evitar» a descompensação de doenças crônicas, «reduzir» consultas em pronto-socorro e internações hospitalares”, os verbos destacados estão na terceira pessoa do subjuntivo.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e II, apenas.",
+        "I, apenas.",
+        "I e III, apenas.",
+        "II e III, apenas.",
+        "II, apenas."
+      ],
+      "correta": "I, apenas.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 11"
+    },
+    {
+      "enunciado": "A respeito de concordância e uso do verbo, analise as assertivas abaixo.\nI. Na frase: “Com uma gestão eficiente, a empresa pode entrar em contato com um funcionário que possui uma doença crônica, mas que não vem adquirindo o medicamento que precisa”, o verbo “vem” também pode receber o acento circunflexo, pois pode concordar com “empresa” e “funcionário”.\nII. Na frase: “Humberto Torloni, diretor técnico da Aon Hewitt, conta que existe, de fato, um potencial para melhor controle das doenças quando o acesso a medicamentos é facilitado”, o verbo “existir” pode ser escrito também no plural, concordando com “doenças”.\nIII. Na frase: “Isso acontece muito com pessoas que têm asma, por exemplo, que estão acostumadas a tomar remédio para acabar com uma crise”, o acento presente no verbo “ter” é usado para indicar plural.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e II, apenas.",
+        "II, apenas.",
+        "I, apenas.",
+        "I e III, apenas.",
+        "III, apenas."
+      ],
+      "correta": "III, apenas.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 12"
+    },
+    {
+      "enunciado": "Assinale a alternativa cujo termo destacado seja um exemplo de derivação regressiva.",
+      "alternativas": [
+        "Um programa que ofereça «ajuda» pode melhorar a aderência aos medicamentos.",
+        "Com uma gestão eficiente, a empresa pode entrar em contato com um funcionário que possui uma doença «crônica».",
+        "O RH, então, pode perguntar a ele por que não está «tomando» o remédio, se parou de tomar por causa de uma reação adversa.",
+        "A não aderência aos remédios por parte do paciente é «frequente» e a principal causa é a falta de recursos.",
+        "Existe, «atualmente», um potencial para melhor controle das doenças quando o acesso a medicamentos é facilitado."
+      ],
+      "correta": "Um programa que ofereça «ajuda» pode melhorar a aderência aos medicamentos.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 13"
+    },
+    {
+      "enunciado": "De acordo com a norma-padrão da Língua Portuguesa, assinale a alternativa incorreta em relação à ocorrência ou não da crase.",
+      "alternativas": [
+        "Os funcionários assistiram a filmes de instrução sobre os principais procedimentos.",
+        "Os diretores vieram a mando do novo chefe da empresa.",
+        "Todos chegaram a reunião com alguns minutos de atraso.",
+        "A empresa está fechada a visitas até que a inspeção acabe.",
+        "Não se pode dar atenção a pessoas que não são competentes sobre o assunto."
+      ],
+      "correta": "Todos chegaram a reunião com alguns minutos de atraso.",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 14"
+    },
+    {
+      "enunciado": "Correlacione as colunas no que se refere à classificação das palavras e assinale a alternativa que apresenta a sequência correta.\nColuna I\n1. Pronome relativo.\n2. Pronome indefinido adjetivo.\n3. Pronome indefinido substantivo.\nColuna II\n( ) O carro que a empresa utilizou é de uso interno.\n( ) Cada funcionário tem o seu próprio modo de pensar.\n( ) O lugar onde a empresa está situada é muito seguro.\n( ) Algo o perturbou ontem durante a reunião.",
+      "alternativas": [
+        "1/ 3/ 2/ 2",
+        "1/ 2/ 1/ 3",
+        "2/ 2/ 1/ 3",
+        "3/ 2/ 1/ 1",
+        "1/ 2/ 3/ 1"
+      ],
+      "correta": "1/ 2/ 1/ 3",
+      "assunto": "Língua Portuguesa",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 15"
+    },
+    {
+      "enunciado": "Na última terça-feira, Edson e outros dois homens compareceram ao cartório. Cada homem solicitou uma certidão diferente (de nascimento, de casamento, negativa de propriedade). Fernando solicitou uma certidão de nascimento. A certidão solicitada por Gustavo saiu em 15 minutos. A certidão negativa de propriedade demorou 2 dias para ficar pronta. Trinta minutos foi o tempo que demorou para sair a certidão de nascimento. Sendo assim, assinale a alternativa incorreta.",
+      "alternativas": [
+        "A certidão solicitada por Edson demorou 2 dias para ficar pronta.",
+        "Gustavo solicitou uma certidão de casamento.",
+        "A certidão de casamento demorou 15 minutos para ficar pronta.",
+        "A certidão de casamento foi solicitada por Edson.",
+        "Edson solicitou a certidão negativa de propriedade."
+      ],
+      "correta": "A certidão de casamento foi solicitada por Edson.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 16"
+    },
+    {
+      "enunciado": "Considerando a proposição “Todo analista é bacharel” como verdadeira, é correto afirmar que",
+      "alternativas": [
+        "“Nenhum analista é bacharel” é uma proposição necessariamente verdadeira.",
+        "“Algum analista não é bacharel” é uma proposição verdadeira ou falsa.",
+        "“Algum analista é bacharel” é uma proposição necessariamente verdadeira.",
+        "“Algum analista é bacharel” é uma proposição verdadeira ou falsa.",
+        "“Algum analista não é bacharel” é uma proposição necessariamente verdadeira."
+      ],
+      "correta": "“Algum analista é bacharel” é uma proposição necessariamente verdadeira.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 17"
+    },
+    {
+      "enunciado": "Se é verdade que “Nenhum SUMP é LAMP” e que “Alguns GRIMP são LAMP”, então é, necessariamente, verdade que",
+      "alternativas": [
+        "algum GRIMP não é SUMP.",
+        "algum GRIMP é SUMP.",
+        "nenhum GRIMP é SUMP.",
+        "algum SUMP é GRIMP.",
+        "nenhum SUMP é GRIMP."
+      ],
+      "correta": "algum GRIMP não é SUMP.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 18"
+    },
+    {
+      "enunciado": "Considere a afirmação A: “C ou D”, sendo C e D, por sua vez:\nC: “Lucas é analista da área administrativa”.\nD: “Se João é analista da área econômica, então Paulo é analista da área contábil”.\nSabe-se que a afirmação A é falsa, desse modo, é correto afirmar que",
+      "alternativas": [
+        "Lucas não é analista da área administrativa; João não é analista da área econômica; Paulo não é analista da área contábil.",
+        "Lucas é analista da área administrativa; João não é analista da área econômica; Paulo não é analista da área contábil.",
+        "Lucas não é analista da área administrativa; João é analista da área econômica; Paulo não é analista da área contábil.",
+        "Lucas é analista da área administrativa; João é analista da área econômica; Paulo não é analista da área contábil.",
+        "Lucas não é analista da área administrativa; João é analista da área econômica; Paulo é analista da área contábil."
+      ],
+      "correta": "Lucas não é analista da área administrativa; João é analista da área econômica; Paulo não é analista da área contábil.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 19"
+    },
+    {
+      "enunciado": "A afirmação “Silvia é magra, ou Tatiana não é magra, ou Úrsula é ruiva” é falsa. Desse modo, é correto afirmar que",
+      "alternativas": [
+        "se Silvia é magra, Tatiana é magra, e se Tatiana é magra, Úrsula é ruiva.",
+        "se Silvia é magra, Tatiana é magra, e se Tatiana não é magra, Úrsula não é ruiva.",
+        "se Tatiana é magra, Silvia é magra, e se Tatiana não é magra, Úrsula não é ruiva.",
+        "se Tatiana não é magra, Silvia é magra, e se Tatiana é magra, Úrsula é ruiva.",
+        "se Silvia não é magra, Tatiana não é magra, e se Úrsula é ruiva, Tatiana não é magra."
+      ],
+      "correta": "se Silvia é magra, Tatiana é magra, e se Tatiana não é magra, Úrsula não é ruiva.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 20"
+    },
+    {
+      "enunciado": "A lâmpada pisca ou o vaga-lume pisca. Se o vaga-lume pisca, então, a estrela não pisca. A estrela pisca se e somente se o olho não pisca. Ora, o olho não pisca. Logo, pode-se afirmar que",
+      "alternativas": [
+        "o vaga-lume e a estrela piscam.",
+        "a lâmpada e a estrela piscam.",
+        "a lâmpada e o vaga-lume piscam.",
+        "a estrela e o olho não piscam.",
+        "a lâmpada e o olho não piscam."
+      ],
+      "correta": "a lâmpada e a estrela piscam.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 22"
+    },
+    {
+      "enunciado": "Felipe viajar é condição necessária para Daniela chorar, e é condição suficiente para Rachel descansar. Por outro lado, Luís sair com Rose é condição necessária e suficiente para Beatriz sorrir e é condição necessária para Rachel descansar. Beatriz não sorriu. Sendo assim, é correto afirmar que",
+      "alternativas": [
+        "Rachel descansou ou Luís saiu com Rose.",
+        "se Daniela não chorou, então Luís saiu com Rose.",
+        "Daniela chorou e Felipe não viajou.",
+        "Felipe viajou e Rachel não descansou.",
+        "Felipe não viajou e Luís não saiu com Rose."
+      ],
+      "correta": "Felipe não viajou e Luís não saiu com Rose.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 23"
+    },
+    {
+      "enunciado": "“Se não abro a porta, abro a janela. Se estou insatisfeito, abro a porta. Se abro a porta, não estou insatisfeito. Se não estou insatisfeito, não abro a janela”. Logo, pode-se afirmar que",
+      "alternativas": [
+        "não abro a porta, estou insatisfeito e não abro a janela.",
+        "abro a porta, estou insatisfeito e não abro a janela.",
+        "não abro a porta, estou satisfeito e não abro a janela.",
+        "abro a porta, não estou insatisfeito e não abro a janela.",
+        "não abro a porta, não estou insatisfeito e abro a janela."
+      ],
+      "correta": "abro a porta, não estou insatisfeito e não abro a janela.",
+      "assunto": "Raciocínio Lógico",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 24"
+    },
+    {
+      "enunciado": "A respeito da licitação e de acordo com a Lei nº 8.666/93 que a rege, analise as assertivas abaixo.\nI. A Administração não pode descumprir as normas e condições do edital, ao qual se acha estritamente vinculada.\nII. Qualquer cidadão é parte legítima para impugnar edital de licitação por irregularidade na aplicação da Lei nº 8.666/93, devendo protocolar o pedido até 10 (dez) dias úteis da data fixada para a abertura dos envelopes de habilitação, devendo a Administração julgar e responder à impugnação em até 5 (cinco) dias úteis.\nIII. Decairá do direito de impugnar os termos do edital de licitação perante a Administração o licitante que não o fizer até o segundo dia útil que anteceder a abertura dos envelopes de habilitação em concorrência, a abertura dos envelopes com as propostas em convite, tomada de preços ou concurso, ou a realização de leilão, as falhas ou irregularidades que viciariam esse edital, hipótese em que tal comunicação não terá efeito de recurso.\nIV. A impugnação feita tempestivamente pelo licitante o impedirá de participar no processo licitatório até o trânsito em julgado da decisão a ela pertinente.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e II, apenas.",
+        "I, II e III, apenas.",
+        "II e III, apenas.",
+        "III e IV, apenas.",
+        "I e III, apenas."
+      ],
+      "correta": "I e III, apenas.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 26"
+    },
+    {
+      "enunciado": "De acordo com a Lei nº 8.666/93, que regulamenta o artigo 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências, assinale a alternativa correta.",
+      "alternativas": [
+        "No julgamento das propostas, a Comissão levará em consideração os critérios objetivos e subjetivos definidos no edital ou convite.",
+        "Poder-se-á considerar oferta de vantagem não prevista no edital ou no convite, desde que vantajosa para a Administração, inclusive financiamentos subsidiados ou a fundo perdido, bem como preço ou vantagem baseada nas ofertas dos demais licitantes.",
+        "É permitida a utilização de elemento ou critério sigiloso, secreto, subjetivo ou reservado desde que o serviço ou obra licitados assim o exijam.",
+        "Não se admitirá proposta que apresente preços global ou unitários simbólicos, irrisórios ou de valor zero, incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos respectivos encargos, ainda que o ato convocatório da licitação não tenha estabelecido limites mínimos, exceto quando se referirem a materiais e instalações de propriedade do próprio licitante, para os quais ele renuncie à parcela ou à totalidade da remuneração.",
+        "Após a fase de habilitação ainda será possível a desistência de proposta, como regra."
+      ],
+      "correta": "Não se admitirá proposta que apresente preços global ou unitários simbólicos, irrisórios ou de valor zero, incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos respectivos encargos, ainda que o ato convocatório da licitação não tenha estabelecido limites mínimos, exceto quando se referirem a materiais e instalações de propriedade do próprio licitante, para os quais ele renuncie à parcela ou à totalidade da remuneração.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 27"
+    },
+    {
+      "enunciado": "Sobre a licitação, segundo a Lei nº 8.666/93, assinale a alternativa incorreta.",
+      "alternativas": [
+        "Serão desclassificadas as propostas que não atendam às exigências do ato convocatório da licitação.",
+        "A Administração poderá celebrar o contrato com preterição da ordem de classificação das propostas ou com terceiros estranhos ao procedimento licitatório, desde que excepcionalmente e de forma justificada, comprovando que há manifesta vantagem à Administração Pública.",
+        "Quando todos os licitantes forem inabilitados ou todas as propostas forem desclassificadas, a Administração poderá fixar aos licitantes o prazo de 8 (oito) dias úteis para a apresentação de nova documentação ou de outras propostas escoimadas das causas referidas na lei, facultada, no caso do convite, a redução deste prazo para 3 (três) dias úteis.",
+        "A nulidade do procedimento licitatório induz à do contrato, ressalvado o disposto em lei.",
+        "No caso de desfazimento do processo licitatório, fica assegurado o contraditório e a ampla defesa."
+      ],
+      "correta": "A Administração poderá celebrar o contrato com preterição da ordem de classificação das propostas ou com terceiros estranhos ao procedimento licitatório, desde que excepcionalmente e de forma justificada, comprovando que há manifesta vantagem à Administração Pública.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 28"
+    },
+    {
+      "enunciado": "Em relação à ação de improbidade administrativa, regulamentada pela Lei nº 8.429/93, assinale a alternativa correta.",
+      "alternativas": [
+        "A ação de improbidade administrativa terá o rito ordinário e como autor apenas o Ministério Público.",
+        "A Fazenda Pública, quando for o caso, promoverá as ações necessárias à complementação do ressarcimento do patrimônio público.",
+        "É possível firmar-se conciliação, desde que abranja todos os pontos da demanda.",
+        "Estando a inicial em devida forma, o juiz mandará autuá-la e ordenará a citação do réu para contestar no prazo de trinta dias.",
+        "Da decisão que receber a petição inicial não caberá recurso."
+      ],
+      "correta": "A Fazenda Pública, quando for o caso, promoverá as ações necessárias à complementação do ressarcimento do patrimônio público.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 29"
+    },
+    {
+      "enunciado": "Segundo a Lei de Improbidade Administrativa, Lei nº 8.429/93, analise as assertivas abaixo.\nI. Constitui crime a representação por ato de improbidade contra agente público ou terceiro beneficiário quando o autor da denúncia o sabe inocente.\nII. A perda da função pública e a suspensão dos direitos políticos se efetivam liminarmente e se consolidam com a sentença condenatória, ainda antes de seu trânsito em julgado.\nIII. A aplicação das sanções previstas na lei independe: da efetiva ocorrência de dano ao patrimônio público, salvo quanto à pena de ressarcimento; e da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas.\nIV. As ações destinadas a levar a efeito as sanções previstas nesta lei podem ser propostas: até 3 (três) anos após o término do exercício de mandato, de cargo em comissão ou de função de confiança; ou dentro do prazo prescricional previsto em lei específica para faltas disciplinares puníveis com demissão a bem do serviço público, nos casos de exercício de cargo efetivo ou emprego.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e II, apenas.",
+        "III, apenas.",
+        "I e III, apenas.",
+        "IV, apenas.",
+        "II e III, apenas."
+      ],
+      "correta": "I e III, apenas.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 30"
+    },
+    {
+      "enunciado": "A Lei Complementar nº 101/2000, denominada Lei de Responsabilidade Fiscal, regula o controle da despesa total com pessoal na Administração Pública. Diante do exposto, assinale a alternativa correta.",
+      "alternativas": [
+        "Para os fins da Lei Complementar nº 101/2000 e da Constituição Federal, a despesa total com pessoal, em cada período de apuração e em cada ente da Federação, não poderá exceder os percentuais da receita corrente líquida, que para os Municípios são de 40% (quarenta por cento).",
+        "É nulo de pleno direito o ato que resulte aumento de despesa com pessoal expedido nos 12 (doze) meses anteriores ao final do mandato do titular do respectivo Poder ou órgão referido na Lei.",
+        "Se a despesa total com pessoal exceder a 95% (noventa e cinco por cento) do limite, são vedados ao Poder ou órgãos referidos na Lei que houver incorrido no excesso, entre outras providências, a criação de cargo, emprego ou função; alteração de estrutura de carreira que implique aumento de despesa; provimento de cargo público, admissão ou contratação de pessoal a qualquer título, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança.",
+        "Se a despesa total com pessoal, do Poder ou órgão referido na Lei, ultrapassar os limites então definidos, o percentual excedente terá de ser eliminado nos dois anos seguintes, sendo que pelo menos um terço no primeiro e dois terços no segundo.",
+        "Não alcançada a redução de despesa com pessoal no prazo estabelecido em Lei, e enquanto perdurar o excesso, o ente não poderá receber transferências voluntárias e nem obter garantia, direta ou indireta, de outro ente, mas poderá contratar operações de crédito de qualquer natureza."
+      ],
+      "correta": "Se a despesa total com pessoal exceder a 95% (noventa e cinco por cento) do limite, são vedados ao Poder ou órgãos referidos na Lei que houver incorrido no excesso, entre outras providências, a criação de cargo, emprego ou função; alteração de estrutura de carreira que implique aumento de despesa; provimento de cargo público, admissão ou contratação de pessoal a qualquer título, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 31"
+    },
+    {
+      "enunciado": "Considerando os termos da Lei nº 1.118/71 que dispõe sobre o Estatuto dos Servidores Públicos do Município de Manaus, analise as assertivas abaixo.\nI. Ao funcionário é proibido referir-se de modo depreciativo, pela imprensa, em informações, parecer ou despacho, às atividades e atos da administração pública, podendo, porém, em trabalho assinado, apreciá-lo do ponto de vista doutrinário ou de organização do serviço com o fito de colaboração e cooperação.\nII. É compatível o exercício do cargo ou função pública municipal com o exercício de cargo ou função subordinado a parente até o segundo grau, especialmente quando se tratar de cargo ou função de imediata confiança e de livre escolha.\nIII. Verificada em processo administrativo a acumulação proibida de cargos municipais, o funcionário perderá os dois cargos esteja de boa ou de má-fé.\nIV. Salvo o caso de aposentadoria por invalidez é permitido ao funcionário aposentado exercer cargo em comissão e participar de órgão de deliberação coletiva, desde que seja julgado apto em inspeção de saúde pela Junta Médica do Município, que precederá a sua posse e respeitado o disposto na lei.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e IV, apenas.",
+        "I e III, apenas.",
+        "II e IV, apenas.",
+        "I, II e III, apenas.",
+        "III e IV, apenas."
+      ],
+      "correta": "I e IV, apenas.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 32"
+    },
+    {
+      "enunciado": "A respeito da responsabilidade do funcionário público, segundo a Lei nº 1.118/71, é correto afirmar que",
+      "alternativas": [
+        "pelo exercício irregular de suas atribuições, o funcionário responderá apenas civil e administrativamente.",
+        "a responsabilidade civil decorre apenas do procedimento doloso do funcionário, que importe em prejuízo para a Fazenda Municipal ou para terceiros.",
+        "o funcionário será obrigado a repor, de uma só vez, a importância do prejuízo causado à Fazenda Municipal, em virtude de alcance, desfalque, remissão ou omissão, em efetuar recolhimento ou estradas nos prazos legais. Nos demais casos, a indenização dos prejuízos causados à Fazenda Municipal poderá ser liquidado mediante o desconto em folha, nunca excedente da décima parte do vencimento ou remuneração, na falta de outros bens que respondam pela indenização.",
+        "em se tratando de danos causados a terceiros, responderá apenas a Fazenda Municipal a indenizar o terceiro, não podendo o funcionário ser cobrado em caso de condenação daquela, mas poderá perder seu cargo.",
+        "a pena de demissão simples aplicada ao funcionário importa na sua exclusão dos quadros do serviço municipal e na impossibilidade de registro do demitido ao serviço público municipal, antes de corridos cinco anos da aplicação da pena."
+      ],
+      "correta": "o funcionário será obrigado a repor, de uma só vez, a importância do prejuízo causado à Fazenda Municipal, em virtude de alcance, desfalque, remissão ou omissão, em efetuar recolhimento ou estradas nos prazos legais. Nos demais casos, a indenização dos prejuízos causados à Fazenda Municipal poderá ser liquidado mediante o desconto em folha, nunca excedente da décima parte do vencimento ou remuneração, na falta de outros bens que respondam pela indenização.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 33"
+    },
+    {
+      "enunciado": "Nos termos da Lei nº 1.118/71, que dispõe sobre o Estatuto dos Funcionários Públicos Municipais de Manaus, assinale a alternativa correta.",
+      "alternativas": [
+        "A aplicação das penas de advertência e repreensão é da competência de todas as autoridades administrativas em relação a seus subordinados.",
+        "Prescreverá em dois anos as faltas sujeitas à pena de demissão, à cassação de aposentadoria ou de disponibilidade.",
+        "São competentes para a instauração de processo administrativo o Prefeito, os Secretários e os Chefes de repartição.",
+        "O funcionário poderá ser exonerado a pedido em qualquer fase do processo administrativo a que estiver respondendo.",
+        "Da decisão final proferida no processo administrativo, não cabe interposição de recurso, devendo o funcionário ajuizar ação perante o Poder Judiciário."
+      ],
+      "correta": "A aplicação das penas de advertência e repreensão é da competência de todas as autoridades administrativas em relação a seus subordinados.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 34"
+    },
+    {
+      "enunciado": "A respeito da revisão do processo administrativo, segundo a Lei nº 1.118/71, assinale a alternativa incorreta.",
+      "alternativas": [
+        "O prazo é de até cinco anos para ser requerida a revisão da sindicância ou do processo administrativo de que resultou a pena disciplinar, quando se aduzirem fatos ou circunstância suscetíveis de justificar a inocência do requerente.",
+        "Tratando-se de funcionário falecido ou desaparecido, a revisão poderá ser requerida por qualquer pessoa constante do seu assessoramento individual.",
+        "Não constitui fundamento para revisão a simples alegação de injustiça da penalidade.",
+        "Na inicial da revisão, o requerente pedirá dia e hora para inquirição das testemunhas que arrolar até o máximo de cinco.",
+        "Julgada procedente a revisão, tornar-se-á sem efeito a penalidade imposta, restabelecendo-se todos os direitos por ela atingidos."
+      ],
+      "correta": "O prazo é de até cinco anos para ser requerida a revisão da sindicância ou do processo administrativo de que resultou a pena disciplinar, quando se aduzirem fatos ou circunstância suscetíveis de justificar a inocência do requerente.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 35"
+    },
+    {
+      "enunciado": "Assinale a alternativa que apresenta a proposição correta sobre a representação numérica de valores reais em precisão dupla (double precision).",
+      "alternativas": [
+        "Utiliza dois bytes para a representação total do número.",
+        "Um bit é desperdiçado.",
+        "Reserva oito bits para o expoente.",
+        "Reserva 52 bits para a mantissa.",
+        "O primeiro bit é reservado para indicar o sinal do expoente."
+      ],
+      "correta": "Reserva 52 bits para a mantissa.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 36"
+    },
+    {
+      "enunciado": "Assinale a alternativa que apresenta duas camadas da arquitetura OSI da ISO, que não pertencem, explicitamente, à arquitetura TCP/IP.",
+      "alternativas": [
+        "Sessão e Apresentação.",
+        "Transporte e Roteamento.",
+        "Sessão e Aplicação.",
+        "Física e Aplicação.",
+        "Aplicação e Transporte."
+      ],
+      "correta": "Sessão e Apresentação.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 37"
+    },
+    {
+      "enunciado": "Quanto aos sistemas operacionais, analise as assertivas abaixo.\nI. A interface de usuário não é um dos elementos principais dos sistemas operacionais, haja vista que alguns nem possuem interface de usuário, necessitando, nesse caso, o uso de terminais de texto.\nII. O kernel (núcleo) de um sistema operacional é responsável por alocar e compartilhar recursos entre os processos em execução.\nIII. Mesmo sistemas operacionais considerados seguros incluem níveis aceitáveis de risco, uma vez que, em sistemas operacionais, a segurança não é um objetivo atingível.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I e III, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I, II e III.",
+        "II, apenas."
+      ],
+      "correta": "II e III, apenas.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 39"
+    },
+    {
+      "enunciado": "Observe os endereços IP abaixo.\n1. 224.192.168.0\n2. 0.126.223.223\n3. 128.1.1.255\n4. 224.192.168.003\nAssinale a alternativa que corresponde, respectivamente, às finalidades ou classes dos endereços IP listados acima.",
+      "alternativas": [
+        "1. Um endereço da classe D/ 2. Um endereço da classe B/ 3. Um endereço multicast/ 4. Um endereço de transmissão pública.",
+        "1. Um endereço da classe D/ 2. Um endereço da classe B/ 3. Um endereço de transmissão pública/ 4. Um endereço multicast.",
+        "1. Broadcasting antigo/ 2. Não usado/ 3. Um endereço de transmissão pública/ 4. Um endereço da classe D.",
+        "1. Um endereço da classe E/ 2. Não usado/ 3. Um endereço multicast/ 4. Um endereço de transmissão pública.",
+        "1. Um endereço da classe E/ 2. Um endereço da classe A/ 3. Um endereço da classe B/ 4. Um endereço da classe E."
+      ],
+      "correta": "1. Broadcasting antigo/ 2. Não usado/ 3. Um endereço de transmissão pública/ 4. Um endereço da classe D.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 41"
+    },
+    {
+      "enunciado": "Assinale a alternativa que apresenta um evento em que o Escalonamento é absolutamente necessário.",
+      "alternativas": [
+        "Término de um processo.",
+        "Execução de algoritmo preemptivo.",
+        "Criação de um processo.",
+        "Interrupção do relógio.",
+        "Interrupção de E/S."
+      ],
+      "correta": "Término de um processo.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 42"
+    },
+    {
+      "enunciado": "Sobre Sistemas Operacionais, correlacione as colunas e assinale a alternativa que apresenta a sequência correta.\nColuna A\n1. High-level.\n2. Short-term.\n3. I/O.\nColuna B\n( ) Decide quantos programas são admitidos no sistema.\n( ) Decide qual processo pendente deve ser tratado pelo dispositivo.\n( ) Decide qual processo deve ser executado.\n( ) Aloca memória e cria um processo.",
+      "alternativas": [
+        "1/ 3/ 2/ 3",
+        "1/ 3/ 2/ 1",
+        "2/ 1/ 2/ 3",
+        "2/ 3/ 1/ 3",
+        "3/ 3/ 2/ 1"
+      ],
+      "correta": "1/ 3/ 2/ 1",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 43"
+    },
+    {
+      "enunciado": "As afirmações abaixo consideram as situações em que o modelo em Cascata da Engenharia de Software é mais adequado.\nI. Em que os requisitos são fixos e o trabalho deve prosseguir até o fim de modo linear.\nII. Em que ocorrem modificações constantes dos requisitos.\nIII. Em que seja necessário o desenvolvimento rápido e sujeito a uma torrente de modificações de características do software.\nÉ correto aplicar o modelo Cascata de desenvolvimento de software nas situações descritas em",
+      "alternativas": [
+        "I, II e III.",
+        "II e III, apenas.",
+        "III, apenas.",
+        "II, apenas.",
+        "I, apenas."
+      ],
+      "correta": "I, apenas.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 44"
+    },
+    {
+      "enunciado": "Assinale a alternativa que apresenta, na Engenharia de Software, a etapa em que se estabelecem as restrições às quais o software deve ser submetido.",
+      "alternativas": [
+        "Gestão de requisitos.",
+        "Análise de requisitos.",
+        "Validação.",
+        "Concepção.",
+        "Especificação."
+      ],
+      "correta": "Análise de requisitos.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 45"
+    },
+    {
+      "enunciado": "Assinale a alternativa correta sobre Banco de Dados.",
+      "alternativas": [
+        "Um banco de dados está na 3FN se, e somente se, os atributos não chaves forem irredutivelmente dependentes de uma chave candidata.",
+        "GRANT é um recurso de controle de dados pertencente à componente de linguagem de manipulação de dados (DML).",
+        "Um banco de dados está na FNBC se, e somente se, cada um dos seus determinantes é uma chave candidata.",
+        "Nenhuma instrução DELETE necessita de cursores.",
+        "A instrução SELECT sempre precisa de cursores."
+      ],
+      "correta": "Um banco de dados está na FNBC se, e somente se, cada um dos seus determinantes é uma chave candidata.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 46"
+    },
+    {
+      "enunciado": "As afirmações abaixo consideram o propósito do livro da ITIL denominado Perspectiva de Negócio.\nI. Instruir os profissionais de Tecnologias da Informação em como examinar as questões e tarefas envolvidas no planejamento, implementação e aperfeiçoamento dos processos de negócio.\nII. Instruir os profissionais de Tecnologias da Informação quanto a sua contribuição para que os objetivos do negócio sejam alcançados.\nIII. Ensinar técnicas de Gerenciamento de riscos, identificação de vulnerabilidade e métodos de Avaliação.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I, apenas.",
+        "II, apenas.",
+        "III, apenas.",
+        "I e II, apenas.",
+        "I e III, apenas."
+      ],
+      "correta": "II, apenas.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 47"
+    },
+    {
+      "enunciado": "Assinale a alternativa correta sobre orientação a objetos na linguagem Java.",
+      "alternativas": [
+        "O encapsulamento e a modularidade são dois dos principais objetivos da orientação a objetos.",
+        "Com a modularidade, procura-se maximizar o acoplamento entre objetos.",
+        "O polimorfismo consiste em uma estrutura hierárquica e modular para a reutilização de código.",
+        "Sobrecarga de métodos é uma técnica relacionada ao polimorfismo.",
+        "Exceções não são tratadas como objetos."
+      ],
+      "correta": "Sobrecarga de métodos é uma técnica relacionada ao polimorfismo.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 48"
+    },
+    {
+      "enunciado": "Em relação ao Gerenciamento de Projetos baseado no PMBOK, correlacione as colunas e assinale a alternativa que apresenta a sequência correta.\nColuna A\n1. Declaração do trabalho (SOW).\n2. Árvore de decisão.\n3. Gold Plating.\n4. Termo de abertura do projeto.\nColuna B\n( ) Gerenciamento da integração.\n( ) Gerenciamento de aquisições.\n( ) Gerenciamento da qualidade.\n( ) Gerenciamento de riscos.",
+      "alternativas": [
+        "3/ 1/ 4/ 2",
+        "1/ 2/ 4/ 3",
+        "4/ 1/ 3/ 2",
+        "4/ 2/ 3/ 1",
+        "3/ 2/ 1/ 4"
+      ],
+      "correta": "4/ 1/ 3/ 2",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 50"
+    },
+    {
+      "enunciado": "As afirmações abaixo consideram as ações adequadas para evitar ataques por SQL injection.\nI. Não se deve usar instruções SQL dinâmicas sempre que possível.\nII. Não se deve usar instruções SQL embutidas (embedded SQL).\nIII. Deve-se utilizar, sempre que possível, a interface gráfica disponível.\nÉ correto o que se afirma em",
+      "alternativas": [
+        "I, apenas.",
+        "II, apenas.",
+        "III, apenas.",
+        "I e II, apenas.",
+        "I e III, apenas."
+      ],
+      "correta": "I e III, apenas.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 51"
+    },
+    {
+      "enunciado": "Assinale a alternativa correta sobre a gerência de bloqueios em banco de dados.",
+      "alternativas": [
+        "A linguagem ANSI SQL/92 fornece recursos explícitos de bloqueios.",
+        "A capacidade de recuperação não é garantida pelo teorema do bloqueio de duas fases.",
+        "O protocolo de bloqueio de duas fases pode levar a impasses, sendo sua principal falha.",
+        "Na prática, usa-se qualquer nível de isolamento que aumente a vazão (throughput) das transações, desde que seja totalmente seguro.",
+        "O protocolo de bloqueio de duas fases impede escalonamentos livres de propagação."
+      ],
+      "correta": "O protocolo de bloqueio de duas fases pode levar a impasses, sendo sua principal falha.",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 52"
+    },
+    {
+      "enunciado": "Assinale a alternativa que preenche correta e respectivamente as lacunas.\n“Servlets são classes Java que estendem javax.servlet.http.HttpServlet, cujo Método ______ passa parâmetros pela URL adicionando-lhe um ? (sinal de interrogação), seguido pelo nome e pelo valor do parâmetro (nome=valor do parâmetro), separados (caso haja mais de um parâmetro) por & e para o Método ______ os parâmetros ______ na QueryString (URL com parâmetros). Servelets, para serem acessíveis, tem que estar configuradas em um arquivo XML que deve ser nomeado de ______.”",
+      "alternativas": [
+        "doPost/ doGet/ não são visíveis/ web.xml",
+        "doGet/ doPost/ não são visíveis/ web.xml",
+        "doPost/ doGet/ são visíveis/ servelet.xml",
+        "doGet/ doPost/ são visíveis/ servelet.xml",
+        "doGet/ doPost/ são visíveis/ web.xml"
+      ],
+      "correta": "doGet/ doPost/ não são visíveis/ web.xml",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 53"
+    },
+    {
+      "enunciado": "Quanto a requisitos mínimos de um portal corporativo, marque V para verdadeiro ou F para falso e assinale a alternativa que apresenta a sequência correta.\n( ) Um portal corporativo deve fornecer conectividade universal aos recursos informacionais com capacidade para gerenciar formatos de dados não estruturados.\n( ) Um portal corporativo deve incluir definição flexível das permissões de acesso para que o administrador conceda permissões de acesso para grupos da empresa por meio dos perfis de usuário.\n( ) Um portal corporativo deve permitir aos usuários personalizarem a interface que utilizam.\n( ) Um portal corporativo deve possuir a capacidade de impedir “chamadas” executadas por outros aplicativos, evitando que ataques externos façam com que a interface programável do portal fique acessível a qualquer usuário.",
+      "alternativas": [
+        "F/ V/ V/ V",
+        "V/ F/ V/ V",
+        "F/ F/ F/ V",
+        "V/ V/ V/ F",
+        "V/ V/ F/ V"
+      ],
+      "correta": "V/ V/ V/ F",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 54"
+    },
+    {
+      "enunciado": "Em relação à Linguagem Java, correlacione as colunas e assinale a alternativa que apresenta a sequência correta.\nColuna A\n( ) java.util\n( ) javax.net.ssl\n( ) javax.swing\n( ) java.awt\nColuna B\n1. Contém as classes de criação de interfaces gráfica com o usuário.\n2. Fornece classes para lidar com fusos horários e globalização.\n3. Desenha por conta própria todos os componentes, ao invés de delegar essa tarefa ao sistema operacional.\n4. Providencia segurança para alguns tipos de operações por redes.",
+      "alternativas": [
+        "3/ 2/ 4/ 1",
+        "2/ 1/ 4/ 3",
+        "4/ 1/ 3/ 2",
+        "2/ 4/ 3/ 1",
+        "3/ 2/ 1/ 4"
+      ],
+      "correta": "2/ 4/ 3/ 1",
+      "assunto": "Conhecimentos Específicos",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 55"
+    },
+    {
+      "enunciado": "Com base no Parágrafo 1º do artigo 41 da Constituição Federal do Brasil, o servidor público estável só perderá o cargo\nI. em virtude de sentença judicial transitada em julgado.\nII. mediante processo administrativo em que lhe seja assegurada ampla defesa.\nIII. mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.\nIV. invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, com direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.\nV. extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração plena ao tempo de serviço, até seu adequado aproveitamento em outro cargo.\nÉ correto o que está contido em",
+      "alternativas": [
+        "I e II, apenas.",
+        "I, II e III, apenas.",
+        "I, II e IV, apenas.",
+        "II, III e V, apenas.",
+        "III, IV e V, apenas."
+      ],
+      "correta": "I, II e III, apenas.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 56"
+    },
+    {
+      "enunciado": "Com base nas disposições do artigo 37 da Constituição Federal, a administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao(s) seguinte(s):\nI. a administração fazendária e seus servidores fiscais não terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei.\nII. a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração.\nIII. as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento.\nIV. a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão.\nV. os acréscimos pecuniários percebidos por servidor público serão computados e acumulados para fins de concessão de acréscimos ulteriores.\nÉ correto o que está contido em",
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "I, II e III, apenas.",
+        "II, III, e IV, apenas.",
+        "II, III, IV e V, apenas."
+      ],
+      "correta": "II, III, e IV, apenas.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 57"
+    },
+    {
+      "enunciado": "Leia as duas conceituações abaixo.\nI. Para assegurar que as entidades da Administração Indireta observem o princípio da especialidade, elaborou-se outro princípio, em consonância com a qual a Administração Pública direta fiscaliza as atividades dos referidos entes, com o objetivo de garantir a observância de suas finalidades institucionais.\nII. Princípio também chamado de princípio da finalidade pública que está presente tanto no momento da elaboração da lei quanto no momento de sua execução em concreto pela Administração Pública. Ele inspira o legislador e vincula a autoridade administrativa em toda sua atuação. No que diz respeito à sua influência na elaboração da lei, é oportuno lembrar que uma das distinções que se costuma fazer entre o direito privado e o direito público (e que vem desde o direito Romano) leva em conta o interesse que se tem em vista proteger.\nOs textos apresentados conceituam, respectivamente, os Princípios da",
+      "alternativas": [
+        "Tutela e da Supremacia do Interesse Público.",
+        "Autotutela e da Legalidade.",
+        "Legitimidade e da Especialidade.",
+        "Veracidade e da Legalidade.",
+        "Proporcionalidade e da Hierarquia."
+      ],
+      "correta": "Tutela e da Supremacia do Interesse Público.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 58"
+    },
+    {
+      "enunciado": "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:\nI. são gratuitas as ações de habeas corpus e habeas data.\nII. o mandado de segurança coletivo pode ser impetrado por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos dois anos, em defesa dos interesses de seus membros ou associados.\nIII. são gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de óbito.\nIV. será concedida extradição de estrangeiro por crime político ou de opinião.\nV. a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento.\nÉ correto o que está contido em",
+      "alternativas": [
+        "I, III e V, apenas.",
+        "I, II, IV e V, apenas.",
+        "II e III, apenas.",
+        "I, III, IV e V, apenas.",
+        "II, IV e V, apenas."
+      ],
+      "correta": "I, III e V, apenas.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 59"
+    },
+    {
+      "enunciado": "É livre a associação profissional ou sindical, observado o seguinte:",
+      "alternativas": [
+        "o aposentado filiado tem direito a votar, mas não poderá ser votado nas organizações sindicais.",
+        "é permitida a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município.",
+        "a lei poderá exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao Poder Público a interferência e a intervenção na organização sindical.",
+        "é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho.",
+        "é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até dois anos após o final do mandato, salvo se cometer falta grave nos termos da lei."
+      ],
+      "correta": "é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho.",
+      "assunto": "Noções de Direito",
+      "origem": "IMPLURB 2012 (Cetro) - Analista Municipal, Análise de Sistemas - questão 60"
+    }
+  ]
+}
